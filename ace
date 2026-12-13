@@ -1613,7 +1613,7 @@ def launch_ace_browser(history, sys_prompt, tier_specs, block=False):
 from pathlib import Path
 import json, os, sys, urllib.request
 ACE_VERSION = "60.1"
-RAW_BASE_URL = "https://raw.githubusercontent.com/AVL19/ace-lite/main"
+RAW_BASE_URL = "https://raw.githubusercontent.com/AVL19/ace-lite-/main"
 
 def check_for_updates(silent: bool = True):
     import threading
