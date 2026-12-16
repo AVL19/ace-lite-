@@ -1,4 +1,4 @@
 {
-  "version": "60.1",
-  "notes": "Standalone ACE Lite CLI release."
+  "version": "60.2",
+  "notes": "Added /key command and non-blocking startup."
 }
