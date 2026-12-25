@@ -19,3 +19,8 @@ Lightweight terminal edition of ACE AI (< 0.1 MB, no browser dependencies).
 * **`/update`** — Update to the latest release | **`uninstall.bat` / `uninstall.sh`** — Clean removal
 
 > Want the full edition with the **ACEPLORER 60.0** built-in browser pre-installed? Use **[AVL19/ace-ai](https://github.com/AVL19/ace-ai)**.
+
+
+### First-Run Security Prompts
+* **Windows SmartScreen:** Click **More info → Run anyway** when opening `install.bat` or `*-Setup.bat`.
+* **macOS Gatekeeper:** **Right-click → Open** on `*-Setup.command` the first time (instead of double-clicking).
